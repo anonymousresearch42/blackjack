@@ -1,0 +1,51 @@
+==============================================================================
+1. UNCONSTRAINED BELLMAN CHECK (ACE = 1) — SYMMETRIC GAME AGAINST T = 17
+==============================================================================
+Best unconstrained payoff against T=17 : W(0) = 1/2 = 0.5000000000
+Exact equality W(0) == 1/2?            : True
+Optimal unconstrained policy           : T=17
+Actions 11..21: 11:D 12:D 13:D 14:D 15:D 16:D 17:S 18:S 19:S 20:S 21:S
+
+==============================================================================
+2. UNCONSTRAINED BELLMAN CHECK (ACE = 1) — CASINO STACKELBERG (D = 12..21)
+==============================================================================
+Dealer D | Unconstrained Player Policy | House Edge (%) | Clean Threshold?
+------------------------------------------------------------------------------
+   12    | T=15                        |   -16.6039%    | True
+   13    | T=15                        |   -10.5472%    | True
+   14    | T=16                        |    -5.2277%    | True
+   15    | T=16                        |    -0.1785%    | True
+   16    | T=16                        |    +5.0449%    | True
+   17    | T=14                        |    +7.2409%    | True
+   18    | T=12                        |    -1.7996%    | True
+   19    | T=12                        |   -17.1356%    | True
+   20    | T=12                        |   -37.4433%    | True
+   21    | T=12                        |   -72.5469%    | True
+
+==============================================================================
+3. FLEXIBLE ACE (1/11) — CASINO STACKELBERG: S-RULES vs H-RULES (12..21)
+==============================================================================
+Rule | Dealer (Th,Ts) | Dealer Bust | Player Opt (Hard, Soft) | House Edge (%)
+------------------------------------------------------------------------------
+S15  |    (15, 15)    |    13.28%   | (T=16 , T=18 )           |    -1.8838%
+H15  |    (15, 16)    |    13.42%   | (T=16 , T=18 )           |    -1.2176%
+S16  |    (16, 16)    |    20.04%   | (T=16 , T=18 )           |    +3.2425%
+H16  |    (16, 17)    |    20.28%   | (T=16 , T=18 )           |    +3.8746%
+S17  |    (17, 17)    |    28.16%   | (T=15 , T=18 )           |    +6.4047%
+H17  |    (17, 18)    |    28.54%   | (T=15 , T=18 )           |    +6.6703%
+S18  |    (18, 18)    |    37.77%   | (T=12 , T=19 )           |    -0.0763%
+H18  |    (18, 19)    |    38.34%   | (T=12 , T=19 )           |    -0.5520%
+S19  |    (19, 19)    |    49.02%   | (T=12 , T=19 )           |   -13.3141%
+H19  |    (19, 20)    |    49.86%   | (T=12 , T=20 )           |   -14.3808%
+
+--- EXACT S17 vs H17 SUMMARY (FLEXIBLE ACE, NO UPCARD) ---
+S17 House Edge = +6.404748%  (Player BR: hard T=15, soft T=18)
+H17 House Edge = +6.670337%  (Player BR: hard T=15, soft T=18)
+H17 - S17 diff = +0.265589 percentage points
+Global optimal dealer rule over ALL (Dh, Ds) in [12..21]^2: (Dh=17, Ds=18) -> Edge = +6.670337% (Player BR: hard T=15, soft T=18)
+
+==============================================================================
+4. FLEXIBLE ACE (1/11) — SYMMETRIC GAME: CHECKING PURE NASH EQUILIBRIA
+==============================================================================
+EXACT PURE NASH EQUILIBRIA OVER ALL STATE-DEPENDENT POLICIES:
+  (Th=17, Ts=19) -> Unconstrained BR: hard T=17, soft T=19
